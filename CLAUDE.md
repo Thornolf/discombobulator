@@ -56,3 +56,28 @@ cargo run -p discombobulator-server --release -- bench <folder>
 
 Building `crates/desktop` on Linux needs `libwebkit2gtk-4.1-dev`, `libayatana-appindicator3-dev`,
 `librsvg2-dev` and `libxdo-dev`.
+
+<!-- working-rules:start — copied from the central working-rules.md by sync-rules.sh; edit the source, not this block -->
+# Working rules
+
+## Existing code
+- Never remove, disable, comment out, bypass or limit existing code or behavior without asking me first and getting a clear yes.
+- This includes tests, lint and CI config, data, and features you think are risky or against some rule.
+- If I explicitly asked for a removal or refactor, that counts as a yes for that code only.
+
+## Constraints
+- Only follow constraints I actually stated, at the scope I gave them. A remark made in passing is not a permanent or project-wide rule.
+- If you're not sure a constraint applies, ask.
+- Don't invent rules for yourself. Propose them and wait for my yes before writing them in CLAUDE.md, memory, plans or code comments.
+
+## Disagreement
+- If you object to something or see a risk, stop and tell me. Never work around it silently.
+
+## End of each task
+- List anything you removed, disabled, limited, filtered or skipped, and why. If there was nothing, say "none".
+- If a constraint caused it, quote where I stated it.
+
+## Rule cleanup
+- When I say "clean up rules", list every rule you wrote that I didn't ask for in CLAUDE.md, memory files, plans and code comments. Show the file, the exact text and why you added it.
+- Don't delete any of them until I tell you which ones to remove.
+<!-- working-rules:end -->
